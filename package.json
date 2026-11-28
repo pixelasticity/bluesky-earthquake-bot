@@ -7,6 +7,7 @@
     "process": "^0.11.10"
   },
   "dependencies": {
+    "@netlify/blobs": "^11.1.12",
     "@netlify/functions": "^2.5.1",
     "dayjs": "^1.11.10",
     "typescript": "^5.3.3"
